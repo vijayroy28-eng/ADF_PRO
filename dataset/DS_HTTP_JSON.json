@@ -2,17 +2,15 @@
 	"name": "DS_HTTP_JSON",
 	"properties": {
 		"linkedServiceName": {
-			"referenceName": "LS_data_lake",
+			"referenceName": "HTTP_git",
 			"type": "LinkedServiceReference"
 		},
 		"annotations": [],
 		"type": "Json",
 		"typeProperties": {
 			"location": {
-				"type": "AzureBlobFSLocation",
-				"fileName": "json_csv.json",
-				"folderPath": "api_HTTP_JSON",
-				"fileSystem": "source"
+				"type": "HttpServerLocation",
+				"relativeUrl": "bulk_rides.json"
 			}
 		},
 		"schema": {}
