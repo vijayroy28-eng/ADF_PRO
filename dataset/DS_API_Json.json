@@ -10,8 +10,7 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": "pokemon.json",
-				"folderPath": "API",
+				"folderPath": "uber",
 				"fileSystem": "sink"
 			}
 		},
