@@ -52,13 +52,21 @@
 					"referenceName": "LS_data_lake",
 					"type": "LinkedServiceReference"
 				},
+				"parameters": {
+					"p_file": {
+						"type": "string"
+					}
+				},
 				"annotations": [],
 				"type": "Json",
 				"typeProperties": {
 					"location": {
 						"type": "AzureBlobFSLocation",
-						"fileName": "pokemon.json",
-						"folderPath": "API",
+						"fileName": {
+							"value": "@{dataset().p_file}.json",
+							"type": "Expression"
+						},
+						"folderPath": "uber",
 						"fileSystem": "sink"
 					}
 				},
@@ -132,17 +140,23 @@
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "LS_data_lake",
+					"referenceName": "HTTP_git",
 					"type": "LinkedServiceReference"
+				},
+				"parameters": {
+					"file_name": {
+						"type": "string"
+					}
 				},
 				"annotations": [],
 				"type": "Json",
 				"typeProperties": {
 					"location": {
-						"type": "AzureBlobFSLocation",
-						"fileName": "json_csv.json",
-						"folderPath": "api_HTTP_JSON",
-						"fileSystem": "source"
+						"type": "HttpServerLocation",
+						"relativeUrl": {
+							"value": "anshlambagit/Uber_Data_Engineer_Project/refs/heads/main/Data/@{dataset().file_name}",
+							"type": "Expression"
+						}
 					}
 				},
 				"schema": {}
@@ -298,7 +312,9 @@
 				},
 				"annotations": [],
 				"type": "RestResource",
-				"typeProperties": {},
+				"typeProperties": {
+					"relativeUrl": "bulk_rides.json"
+				},
 				"schema": []
 			},
 			"dependsOn": []
@@ -542,8 +558,8 @@
 				"typeProperties": {
 					"location": {
 						"type": "AzureBlobFSLocation",
-						"fileName": "empty.json",
-						"folderPath": "monitor",
+						"fileName": "files_array.json",
+						"folderPath": "uber_raw",
 						"fileSystem": "source"
 					}
 				},

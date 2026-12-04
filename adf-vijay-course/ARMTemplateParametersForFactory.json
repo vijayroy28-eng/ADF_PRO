@@ -45,7 +45,7 @@
 			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
 		},
 		"HTTP_git_properties_typeProperties_url": {
-			"value": "https://raw.githubusercontent.com/anshlambagit/AzureInterviewQuestions/refs/heads/main/orders_data.csv"
+			"value": "https://github.com/"
 		},
 		"LS_API_CONN_properties_typeProperties_url": {
 			"value": "https://raw.githubusercontent.com"
@@ -66,7 +66,7 @@
 			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
 		},
 		"LS_rest_HTTP_properties_typeProperties_url": {
-			"value": "https://raw.githubusercontent.com/anshlambagit/AzureInterviewQuestions/refs/heads/main/orders_data.csv"
+			"value": "https://raw.githubusercontent.com/anshlambagit/Uber_Data_Engineer_Project/refs/heads/main/Data/"
 		},
 		"Rest_API_LS_properties_typeProperties_url": {
 			"value": "https://pokeapi.co/api/v2/pokemon"

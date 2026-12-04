@@ -61,7 +61,7 @@
 		},
 		"HTTP_git_properties_typeProperties_url": {
 			"type": "string",
-			"defaultValue": "https://raw.githubusercontent.com/anshlambagit/AzureInterviewQuestions/refs/heads/main/orders_data.csv"
+			"defaultValue": "https://github.com/"
 		},
 		"LS_API_CONN_properties_typeProperties_url": {
 			"type": "string",
@@ -89,7 +89,7 @@
 		},
 		"LS_rest_HTTP_properties_typeProperties_url": {
 			"type": "string",
-			"defaultValue": "https://raw.githubusercontent.com/anshlambagit/AzureInterviewQuestions/refs/heads/main/orders_data.csv"
+			"defaultValue": "https://raw.githubusercontent.com/anshlambagit/Uber_Data_Engineer_Project/refs/heads/main/Data/"
 		},
 		"Rest_API_LS_properties_typeProperties_url": {
 			"type": "string",
