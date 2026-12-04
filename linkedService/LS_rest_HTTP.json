@@ -1,13 +1,13 @@
 {
 	"name": "LS_rest_HTTP",
-	"type": "Microsoft.DataFactory/factories/linkedservices",
 	"properties": {
 		"annotations": [],
 		"type": "RestService",
 		"typeProperties": {
-			"url": "https://raw.githubusercontent.com/anshlambagit/AzureInterviewQuestions/refs/heads/main/orders_data.csv",
+			"url": "https://github.com/anshlambagit/Uber_Data_Engineer_Project/tree/55510e80c8a9bcdf82714651685008f756a31d97/Data",
 			"enableServerCertificateValidation": true,
 			"authenticationType": "Anonymous"
 		}
-	}
+	},
+	"type": "Microsoft.DataFactory/factories/linkedservices"
 }
