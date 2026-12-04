@@ -10,8 +10,8 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": "empty.json",
-				"folderPath": "monitor",
+				"fileName": "files_array.json",
+				"folderPath": "uber_raw",
 				"fileSystem": "source"
 			}
 		},
