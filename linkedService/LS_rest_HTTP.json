@@ -4,7 +4,7 @@
 		"annotations": [],
 		"type": "RestService",
 		"typeProperties": {
-			"url": "https://github.com/anshlambagit/Uber_Data_Engineer_Project/tree/55510e80c8a9bcdf82714651685008f756a31d97/Data",
+			"url": "https://raw.githubusercontent.com/anshlambagit/Uber Data Engineer Project/refs/heads/main/Data/",
 			"enableServerCertificateValidation": true,
 			"authenticationType": "Anonymous"
 		}
