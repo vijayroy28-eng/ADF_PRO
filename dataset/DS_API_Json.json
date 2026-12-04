@@ -5,11 +5,20 @@
 			"referenceName": "LS_data_lake",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"p_file": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "Json",
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@{dataset().p_file}.json",
+					"type": "Expression"
+				},
 				"folderPath": "uber",
 				"fileSystem": "sink"
 			}
