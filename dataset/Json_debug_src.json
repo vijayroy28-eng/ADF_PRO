@@ -1,6 +1,10 @@
 {
 	"name": "Json_debug_src",
 	"properties": {
+		"linkedServiceName": {
+			"referenceName": "HttpServer_debug",
+			"type": "LinkedServiceReference"
+		},
 		"parameters": {
 			"p_input_filename": {
 				"type": "String"
@@ -8,6 +12,15 @@
 		},
 		"annotations": [],
 		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "HttpServerLocation",
+				"relativeUrl": {
+					"value": "anshlambagit/Uber_Data_Engineer/refs/heads/main/Data/@{dataset().p_input_filename}",
+					"type": "Expression"
+				}
+			}
+		},
 		"schema": {}
 	}
 }
