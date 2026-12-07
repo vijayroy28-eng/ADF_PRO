@@ -14,6 +14,15 @@
 		"AzureDataLakeStorage2_accountKey": {
 			"value": ""
 		},
+		"AzureDataLakeStorage3_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage4_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage5_accountKey": {
+			"value": ""
+		},
 		"Azure_LS_Data_Lake_accountKey": {
 			"value": ""
 		},
@@ -41,10 +50,25 @@
 		"AzureDataLakeStorage2_properties_typeProperties_url": {
 			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
 		},
+		"AzureDataLakeStorage3_properties_typeProperties_url": {
+			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage4_properties_typeProperties_url": {
+			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage5_properties_typeProperties_url": {
+			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
+		},
 		"Azure_LS_Data_Lake_properties_typeProperties_url": {
 			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
 		},
 		"HTTP_git_properties_typeProperties_url": {
+			"value": "https://github.com/"
+		},
+		"HttpServer_debug_properties_typeProperties_url": {
+			"value": "https://github.com/"
+		},
+		"HttpServer_git_source_properties_typeProperties_url": {
 			"value": "https://github.com/"
 		},
 		"LS_API_CONN_properties_typeProperties_url": {
@@ -61,6 +85,9 @@
 		},
 		"LS_Data_LAKE_v2_properties_typeProperties_url": {
 			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
+		},
+		"LS_HttpServer_git_properties_typeProperties_url": {
+			"value": "https://github.com/"
 		},
 		"LS_data_lake_properties_typeProperties_url": {
 			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
