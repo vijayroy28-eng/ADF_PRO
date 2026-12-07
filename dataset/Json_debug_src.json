@@ -1,0 +1,18 @@
+{
+	"name": "Json_debug_src",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "HttpServer_git_source",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "HttpServerLocation",
+				"relativeUrl": "vijayroy28-eng/UberProject/blob/main/DATA/map_cities.json"
+			}
+		},
+		"schema": {}
+	}
+}

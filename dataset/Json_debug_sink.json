@@ -1,0 +1,19 @@
+{
+	"name": "Json_debug_sink",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureDataLakeStorage5",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "uber",
+				"fileSystem": "sink"
+			}
+		},
+		"schema": {}
+	}
+}
