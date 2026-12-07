@@ -81,7 +81,7 @@
 		},
 		"HttpServer_debug_properties_typeProperties_url": {
 			"type": "string",
-			"defaultValue": "https://github.com/"
+			"defaultValue": "https://raw.githubusercontent.com/"
 		},
 		"HttpServer_git_source_properties_typeProperties_url": {
 			"type": "string",
@@ -413,7 +413,7 @@
 				"type": "HttpServer",
 				"typeProperties": {
 					"url": "[parameters('HttpServer_debug_properties_typeProperties_url')]",
-					"enableServerCertificateValidation": false,
+					"enableServerCertificateValidation": true,
 					"authenticationType": "Anonymous"
 				}
 			},

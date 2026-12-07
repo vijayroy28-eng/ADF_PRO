@@ -15,6 +15,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'linkedServiceDL'"
 		},
+		"GitHub1_credential": {
+			"type": "secureString",
+			"metadata": "Secure string for 'credential' of 'GitHub1'"
+		},
 		"json_logs_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storagedatafactoryvijay.dfs.core.windows.net/"
@@ -30,6 +34,10 @@
 		"new_file_trigger_properties_typeProperties_scope": {
 			"type": "string",
 			"defaultValue": "/subscriptions/03184a45-1ab6-4d6c-a726-dbe9b9530a7a/resourceGroups/RG-ADF_Course/providers/Microsoft.Storage/storageAccounts/storagedatafactoryvijay"
+		},
+		"GitHub1_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "vijayroy28"
 		}
 	},
 	"variables": {
@@ -101,6 +109,24 @@
 					"events": [
 						"Microsoft.Storage.BlobCreated"
 					]
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/GitHub1')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "GitHub",
+				"typeProperties": {
+					"username": "[parameters('GitHub1_properties_typeProperties_username')]",
+					"credential": {
+						"type": "SecureString",
+						"value": "[parameters('GitHub1_credential')]"
+					},
+					"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDY2QjU1RjJGLUQzMUYtNDUwQy1CMUQ0LTFCODYwRTI1NTQ0OV9iNTJjYzBjMS05MmNkLTQ2MzctOWFhMy02MjNjMDY4MTI3N2UiDQp9"
 				}
 			},
 			"dependsOn": []
@@ -480,7 +506,7 @@
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "HttpServer_git_source",
+					"referenceName": "HttpServer_debug",
 					"type": "LinkedServiceReference"
 				},
 				"parameters": {
@@ -494,7 +520,7 @@
 					"location": {
 						"type": "HttpServerLocation",
 						"relativeUrl": {
-							"value": "vijayroy28-eng/UberProject/DATA/@{dataset().p_input_filename}",
+							"value": "anshlambagit/Uber_Data_Engineer_Project/refs/heads/main/Data/@{dataset().p_input_filename}",
 							"type": "Expression"
 						}
 					}
@@ -542,29 +568,6 @@
 					"escapeChar": "\\",
 					"firstRowAsHeader": true,
 					"quoteChar": "\""
-				},
-				"schema": []
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/Parquet_Data_Set')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "Azure_LS_Data_Lake",
-					"type": "LinkedServiceReference"
-				},
-				"annotations": [],
-				"type": "Parquet",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"folderPath": "orders",
-						"fileSystem": "sink"
-					},
-					"compressionCodec": "snappy"
 				},
 				"schema": []
 			},

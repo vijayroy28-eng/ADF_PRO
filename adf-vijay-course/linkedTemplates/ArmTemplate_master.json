@@ -55,6 +55,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'linkedServiceDL'"
 		},
+		"GitHub1_credential": {
+			"type": "secureString",
+			"metadata": "Secure string for 'credential' of 'GitHub1'"
+		},
 		"ADF_Project_Linked_Service_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storagedatafactoryvijay.dfs.core.windows.net/"
@@ -89,7 +93,7 @@
 		},
 		"HttpServer_debug_properties_typeProperties_url": {
 			"type": "string",
-			"defaultValue": "https://github.com/"
+			"defaultValue": "https://raw.githubusercontent.com/"
 		},
 		"HttpServer_git_source_properties_typeProperties_url": {
 			"type": "string",
@@ -146,6 +150,10 @@
 		"new_file_trigger_properties_typeProperties_scope": {
 			"type": "string",
 			"defaultValue": "/subscriptions/03184a45-1ab6-4d6c-a726-dbe9b9530a7a/resourceGroups/RG-ADF_Course/providers/Microsoft.Storage/storageAccounts/storagedatafactoryvijay"
+		},
+		"GitHub1_properties_typeProperties_username": {
+			"type": "string",
+			"defaultValue": "vijayroy28"
 		},
 		"containerUri": {
 			"type": "string",
@@ -285,6 +293,9 @@
 					"linkedServiceDL_accountKey": {
 						"value": "[parameters('linkedServiceDL_accountKey')]"
 					},
+					"GitHub1_credential": {
+						"value": "[parameters('GitHub1_credential')]"
+					},
 					"json_logs_properties_typeProperties_url": {
 						"value": "[parameters('json_logs_properties_typeProperties_url')]"
 					},
@@ -296,6 +307,9 @@
 					},
 					"new_file_trigger_properties_typeProperties_scope": {
 						"value": "[parameters('new_file_trigger_properties_typeProperties_scope')]"
+					},
+					"GitHub1_properties_typeProperties_username": {
+						"value": "[parameters('GitHub1_properties_typeProperties_username')]"
 					}
 				}
 			},

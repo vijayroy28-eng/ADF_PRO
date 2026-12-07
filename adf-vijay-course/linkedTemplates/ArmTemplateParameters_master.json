@@ -41,6 +41,9 @@
 		"linkedServiceDL_accountKey": {
 			"value": ""
 		},
+		"GitHub1_credential": {
+			"value": ""
+		},
 		"ADF_Project_Linked_Service_properties_typeProperties_url": {
 			"value": "https://storagedatafactoryvijay.dfs.core.windows.net/"
 		},
@@ -66,7 +69,7 @@
 			"value": "https://github.com/"
 		},
 		"HttpServer_debug_properties_typeProperties_url": {
-			"value": "https://github.com/"
+			"value": "https://raw.githubusercontent.com/"
 		},
 		"HttpServer_git_source_properties_typeProperties_url": {
 			"value": "https://github.com/"
@@ -109,6 +112,9 @@
 		},
 		"new_file_trigger_properties_typeProperties_scope": {
 			"value": "/subscriptions/03184a45-1ab6-4d6c-a726-dbe9b9530a7a/resourceGroups/RG-ADF_Course/providers/Microsoft.Storage/storageAccounts/storagedatafactoryvijay"
+		},
+		"GitHub1_properties_typeProperties_username": {
+			"value": "vijayroy28"
 		},
 		"containerUri": {
 			"value": ""
