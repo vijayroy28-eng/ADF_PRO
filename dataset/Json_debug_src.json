@@ -16,7 +16,7 @@
 			"location": {
 				"type": "HttpServerLocation",
 				"relativeUrl": {
-					"value": "vijayroy28-eng/UberProject/blob/main/DATA/@{dataset().p_input_filename}",
+					"value": "vijayroy28-eng/UberProject/DATA/@{dataset().p_input_filename}",
 					"type": "Expression"
 				}
 			}
