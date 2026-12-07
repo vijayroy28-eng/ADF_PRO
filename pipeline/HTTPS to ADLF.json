@@ -91,11 +91,11 @@
 							},
 							"inputs": [
 								{
-									"referenceName": "DS_HTTP_JSON",
+									"referenceName": "Json_debug_src",
 									"type": "DatasetReference",
 									"parameters": {
-										"file_name": {
-											"value": "@item().file",
+										"p_input_filename": {
+											"value": "@{item().file}.json",
 											"type": "Expression"
 										}
 									}

@@ -5,12 +5,20 @@
 			"referenceName": "HttpServer_git_source",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"p_input_filename": {
+				"type": "String"
+			}
+		},
 		"annotations": [],
 		"type": "Json",
 		"typeProperties": {
 			"location": {
 				"type": "HttpServerLocation",
-				"relativeUrl": "vijayroy28-eng/UberProject/blob/main/DATA/map_cities.json"
+				"relativeUrl": {
+					"value": "vijayroy28-eng/UberProject/blob/main/DATA/@{dataset().p_input_filename}",
+					"type": "Expression"
+				}
 			}
 		},
 		"schema": {}
